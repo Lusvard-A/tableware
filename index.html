@@ -1,0 +1,735 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison Delacroix — Travertine &amp; Garnet Edition</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'travertine-surface': '#F2ECE1',
+            'travertine-band': '#E8DFD0',
+            'travertine-card': '#FAF7F1',
+            'travertine-border': '#CFC3B1',
+            'travertine-ink': '#1D1916',
+            'travertine-muted': '#574F46',
+            'garnet': '#7A1F2B',
+            'garnet-deep': '#550113',
+            'on-garnet': '#FFFFFF',
+            'brass': '#77592D',
+            'champagne': '#E8C08A',
+            'hero-scrim': '#1D1916',
+          },
+          borderRadius: {
+            'none': '0px',
+            'sm': '2px',
+            'DEFAULT': '4px',
+            'md': '6px',
+            'lg': '8px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section-md': '64px',
+            'section-lg': '96px',
+            'page-margin': '48px',
+          },
+          fontFamily: {
+            'display': ['"Cormorant"', 'serif'],
+            'headline': ['"Cormorant"', 'serif'],
+            'title': ['"Lato"', 'sans-serif'],
+            'body': ['"Lato"', 'sans-serif'],
+            'label': ['"Lato"', 'sans-serif'],
+            'mono': ['"Red Hat Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-0.75px', fontWeight: '500' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+            'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '500' }],
+            'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+            'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+            'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+            'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+            'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+            'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '700' }],
+            'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+            'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+            'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+            'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '700' }],
+            'label-md': ['12px', { lineHeight: '14px', letterSpacing: '1px', fontWeight: '700' }],
+            'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '700' }],
+            'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+          },
+          transitionDuration: {
+            'state-change': '180ms',
+            'slide-transition': '420ms',
+            'surface-enter': '280ms',
+          },
+          transitionTimingFunction: {
+            'state-change': 'ease-out',
+            'slide-transition': 'cubic-bezier(0.22, 1, 0.36, 1)',
+            'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Lato:wght@300;400;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-travertine-surface text-travertine-ink font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Garnet Red Heritage Ribbon -->
+    <div class="bg-garnet text-on-garnet border-b border-travertine-border">
+      <div class="max-w-[1360px] mx-auto px-gutter-lg lg:px-page-margin py-gutter-xs flex items-center justify-between">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest">Haute Cristallerie &amp; Orfèvrerie · Paris</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-widest hidden sm:inline">Complimentary White-Glove Delivery</span>
+      </div>
+    </div>
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-travertine-surface border-b border-travertine-border">
+      <div class="max-w-[1360px] mx-auto px-gutter-lg lg:px-page-margin h-20 grid grid-cols-3 items-center gap-gutter-md">
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#products" class="font-label text-label-md uppercase tracking-widest text-travertine-ink hover:text-garnet transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Products</span>
+          </a>
+          <a href="#slides" class="font-label text-label-md uppercase tracking-widest text-travertine-ink hover:text-garnet transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Craft Slides</span>
+          </a>
+          <a href="#design" class="font-label text-label-md uppercase tracking-widest text-travertine-ink hover:text-garnet transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Design</span>
+          </a>
+          <a href="#journal" class="font-label text-label-md uppercase tracking-widest text-travertine-ink hover:text-garnet transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Journal</span>
+          </a>
+        </nav>
+
+        <div class="md:hidden flex items-center">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open menu" class="inline-flex items-center justify-center w-10 h-10 border border-travertine-border bg-travertine-card text-travertine-ink rounded-sm">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+
+        <a href="#top" class="flex flex-col items-center justify-center text-center">
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-travertine-ink tracking-widest uppercase">Maison Delacroix</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-garnet uppercase tracking-widest">Cristal · Argenterie · 1842</span>
+        </a>
+
+        <div class="flex items-center justify-end gap-gutter-md">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search collections" class="inline-flex items-center justify-center w-10 h-10 border border-travertine-border bg-travertine-card text-travertine-ink rounded-sm transition-colors duration-state-change hover:border-garnet">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+          </button>
+
+          <button type="button" aria-label="Shopping bag" class="inline-flex items-center gap-gutter-sm px-gutter-md h-10 border border-travertine-border bg-travertine-card text-travertine-ink rounded-sm transition-colors duration-state-change hover:border-garnet">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+            <span id="bag-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-5 h-5 px-gutter-xs bg-garnet text-on-garnet rounded-full tabular-nums">
+              <span id="bag-count-text" data-design-text-token="label-sm" class="font-label text-label-sm">2</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Intro Hero (Photo / Atelier Film Toggle) -->
+      <section class="relative bg-hero-scrim overflow-hidden border-b border-travertine-border">
+        <div class="relative min-h-[640px] lg:min-h-[700px] flex items-end">
+          <img id="hero-media-img" src="https://lh3.googleusercontent.com/aida/ALJJyrARyPVHdhezX9uyzPP6-UJaby84cVjJNEUYVHs9BC0oDAfU8i5l5UeYh91MGdMA6U9jF0-L8QPfUzMDX4nxhW0ALv9ssJi5ES991JkAna5PPIpzuWmNl-c50ppyy__QAtWvpDwfj-axCSyDgk6rlBHfq8VBw47mpmmsA29Ebk9BWN03tfREUSARnWk7A_mw0GoyLgyiB6rBKJe7PnIW32xusn2BfibvzrGFs9yjmXLaP-c85zAHi8CCnrS-axlVKw" alt="Faceted clear and ruby-red lead-crystal goblets beside mirror-polished silver flatware" class="absolute inset-0 w-full h-full object-cover opacity-90 transition-opacity duration-slide-transition ease-slide-transition">
+          <div class="absolute inset-0 bg-gradient-to-t from-hero-scrim via-hero-scrim/60 to-transparent"></div>
+
+          <div class="relative z-10 w-full max-w-[1360px] mx-auto px-gutter-lg lg:px-page-margin py-section-md lg:py-section-lg grid grid-cols-1 lg:grid-cols-12 items-end gap-gutter-xl">
+            <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="inline-block w-6 h-px bg-champagne"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-champagne uppercase tracking-widest">
+                  Haute Tableware &amp; Cutlery · Grand Salon
+                </span>
+              </div>
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-on-garnet text-balance">
+                Prismatic Crystal, Forged Silver
+              </h1>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-travertine-surface max-w-prose text-pretty">
+                Faceted lead-crystal stemware, Limoges gold-rimmed porcelain, and heirloom 80-micron silver cutlery composed for luminous evening tables.
+              </p>
+              <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+                <a href="#products" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-garnet text-on-garnet rounded-sm font-label text-label-lg uppercase tracking-widest transition-colors duration-state-change ease-state-change hover:bg-garnet-deep">
+                  <span data-design-text-token="label-lg">Shop Tableware &amp; Cutlery</span>
+                </a>
+                <button id="toggle-intro-film" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md border border-travertine-surface text-on-garnet rounded-sm font-label text-label-lg uppercase tracking-widest transition-colors duration-state-change ease-state-change hover:bg-hero-scrim">
+                  <span id="film-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">play_circle</span>
+                  <span id="film-label" data-design-text-token="label-lg">Watch Atelier Film</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 flex lg:justify-end">
+              <div id="film-status-card" class="bg-hero-scrim/90 border border-travertine-border text-on-garnet p-gutter-lg rounded-sm max-w-xs flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-md">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-champagne uppercase tracking-widest">Intro Medium</span>
+                  <span id="media-mode-pill" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-garnet">STILL · 01</span>
+                </div>
+                <p id="media-caption" data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-surface">
+                  Place Vendôme evening setting. Toggle to preview the 35mm crystal &amp; silver atelier reel.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Editorial Info Slides -->
+      <section id="slides" class="py-section-md lg:py-section-lg border-b border-travertine-border bg-travertine-surface">
+        <div class="max-w-[1360px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-garnet uppercase tracking-widest">Savoir-Faire · Info Slides</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-travertine-ink">
+                Crystal, Porcelain &amp; Silver Craft
+              </h2>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-travertine-muted max-w-md text-pretty">
+              Explore the three disciplines behind our grand salon table settings—from mouth-blown lead crystal to hand-forged flatware.
+            </p>
+          </div>
+
+          <!-- COMPONENT: carousel-default -->
+          <section id="craft-carousel" aria-label="Maison Craftsmanship Highlights" aria-roledescription="carousel" data-component-id="carousel-default" data-component-type="carousel" data-component-variant="default" class="bg-travertine-card border border-travertine-border rounded-sm overflow-hidden">
+            <div aria-live="polite">
+              <!-- Slide 1 -->
+              <div data-slide-index="0" role="group" aria-roledescription="slide" aria-label="1 of 3" class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+                <div class="lg:col-span-7 aspect-[16/9] bg-travertine-band overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBdNDkyZTb8Z7lQfb-c6aoP9w_rWteYz9paToh7i_SFt36uZVOQ_HJcgDE97ZXUhjwZ5loH76BEl65J9Q04YeqLeRAFuiPJS2EEQ9guQsSWS5KgpSE8sgWtEdkqfcjmGIaflFQ7Nmvt3sSnmOTnt0JWLLQKcR9vdylCEcG1n1Y3JQR55sRF5zViggykTvl2Uvt2-6AI5NxNd_UkOdKpnJdzRuj0YD1YQZqSt2hUeg01a6zhBFKDzlp00qXemm35T3U" alt="Fluted silver and 24k gold vermeil flatware handles" class="w-full h-full object-cover">
+                </div>
+                <div class="lg:col-span-5 p-gutter-xl flex flex-col justify-center gap-gutter-md bg-travertine-card">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-garnet uppercase tracking-widest">Slide 01 / 03 · Orfèvrerie</span>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-travertine-ink">
+                    80-Micron Silver &amp; 24k Vermeil
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-travertine-muted text-pretty">
+                    Drop-forged 18/10 steel cores plated with 80 microns of pure silver and accented in 24k gold vermeil for radiant candlelit reflection.
+                  </p>
+                  <div class="pt-gutter-sm border-t border-travertine-border flex items-center justify-between">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-travertine-muted tabular-nums">Deposit: 80 Microns</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-brass tabular-nums">Hallmark IV</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div data-slide-index="1" role="group" aria-roledescription="slide" aria-label="2 of 3" hidden class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+                <div class="lg:col-span-7 aspect-[16/9] bg-travertine-band overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrARyPVHdhezX9uyzPP6-UJaby84cVjJNEUYVHs9BC0oDAfU8i5l5UeYh91MGdMA6U9jF0-L8QPfUzMDX4nxhW0ALv9ssJi5ES991JkAna5PPIpzuWmNl-c50ppyy__QAtWvpDwfj-axCSyDgk6rlBHfq8VBw47mpmmsA29Ebk9BWN03tfREUSARnWk7A_mw0GoyLgyiB6rBKJe7PnIW32xusn2BfibvzrGFs9yjmXLaP-c85zAHi8CCnrS-axlVKw" alt="Faceted clear and ruby-red lead crystal goblets" class="w-full h-full object-cover">
+                </div>
+                <div class="lg:col-span-5 p-gutter-xl flex flex-col justify-center gap-gutter-md bg-travertine-card">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-garnet uppercase tracking-widest">Slide 02 / 03 · Cristallerie</span>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-travertine-ink">
+                    Hand-Cut 24% Lead Crystal
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-travertine-muted text-pretty">
+                    Mouth-blown and wheel-faceted with architectural flat cuts and signature 24k gold-infused ruby crystal for crystalline acoustic resonance.
+                  </p>
+                  <div class="pt-gutter-sm border-t border-travertine-border flex items-center justify-between">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-travertine-muted tabular-nums">Index: 1.545 Refractive</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-brass tabular-nums">6 Flat Cuts</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 3 -->
+              <div data-slide-index="2" role="group" aria-roledescription="slide" aria-label="3 of 3" hidden class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+                <div class="lg:col-span-7 aspect-[16/9] bg-travertine-band overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAUhqMMSqgaOwCZOcTiRSdvFpuFSEH6zObSExzAlj3Lza_1JxvIMs9MmBr8_4MO53v4l-PrdcZFWa0fQd8b_MbyLYJp4K9l2GNeuEM_6CRhL_CrjGSR4McpRZ2BFty27Aursk-SLWu_qQr5xEaeyeu0K1wSNwquTWtt2NlNps9sll_F6O6R5lynGGiYwKvIO5XXu0bjoBXL96l7hAWxROD_UNzdTXq-iDikj9Hxs3L15nAs8tR9UvqL803kYNo" alt="Master silversmith inspecting forged flatware" class="w-full h-full object-cover">
+                </div>
+                <div class="lg:col-span-5 p-gutter-xl flex flex-col justify-center gap-gutter-md bg-travertine-card">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-garnet uppercase tracking-widest">Slide 03 / 03 · Porcelain &amp; Forging</span>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-travertine-ink">
+                    Limoges Porcelain &amp; Table Balance
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-travertine-muted text-pretty">
+                    Translucent kaolin porcelain rimmed in burnished gold, calibrated to frame the weight and proportion of every knife, fork, and goblet.
+                  </p>
+                  <div class="pt-gutter-sm border-t border-travertine-border flex items-center justify-between">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-travertine-muted tabular-nums">Kiln: 1,400 °C</span>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-brass tabular-nums">28 Craft Stages</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="px-gutter-xl py-gutter-md border-t border-travertine-border bg-travertine-band flex items-center justify-between gap-gutter-md">
+              <div role="group" aria-label="Slide controls" class="flex items-center gap-gutter-sm">
+                <button type="button" data-slide-dot="0" aria-label="Slide 1" aria-current="true" class="w-10 h-1 bg-garnet rounded-none transition-colors duration-state-change"></button>
+                <button type="button" data-slide-dot="1" aria-label="Slide 2" aria-current="false" class="w-10 h-1 bg-travertine-border rounded-none transition-colors duration-state-change hover:bg-brass"></button>
+                <button type="button" data-slide-dot="2" aria-label="Slide 3" aria-current="false" class="w-10 h-1 bg-travertine-border rounded-none transition-colors duration-state-change hover:bg-brass"></button>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <button id="prev-slide-btn" type="button" aria-label="Previous slide" class="inline-flex items-center justify-center w-10 h-10 border border-travertine-border bg-travertine-card text-travertine-ink rounded-sm hover:border-garnet transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+                </button>
+                <button id="next-slide-btn" type="button" aria-label="Next slide" class="inline-flex items-center justify-center w-10 h-10 border border-travertine-border bg-travertine-card text-travertine-ink rounded-sm hover:border-garnet transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- Products Shop Section (Tableware + Cutlery) -->
+      <section id="products" class="py-section-md lg:py-section-lg bg-travertine-band border-b border-travertine-border">
+        <div class="max-w-[1360px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-garnet uppercase tracking-widest">La Boutique · Crystal, Porcelain &amp; Cutlery</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-travertine-ink">
+                Tableware &amp; Flatware Collections
+              </h2>
+            </div>
+
+            <div role="tablist" aria-label="Product categories" class="flex flex-wrap items-center gap-gutter-sm">
+              <button type="button" role="tab" aria-selected="true" data-filter="all" class="filter-tab px-gutter-md py-gutter-sm bg-garnet text-on-garnet rounded-sm font-label text-label-md uppercase tracking-widest transition-colors duration-state-change">
+                <span data-design-text-token="label-md">All Pieces</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-filter="crystal" class="filter-tab px-gutter-md py-gutter-sm bg-travertine-card text-travertine-ink border border-travertine-border rounded-sm font-label text-label-md uppercase tracking-widest hover:border-garnet transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Crystal &amp; Glassware</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-filter="porcelain" class="filter-tab px-gutter-md py-gutter-sm bg-travertine-card text-travertine-ink border border-travertine-border rounded-sm font-label text-label-md uppercase tracking-widest hover:border-garnet transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Porcelain</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-filter="cutlery" class="filter-tab px-gutter-md py-gutter-sm bg-travertine-card text-travertine-ink border border-travertine-border rounded-sm font-label text-label-md uppercase tracking-widest hover:border-garnet transition-colors duration-state-change">
+                <span data-design-text-token="label-md">Cutlery &amp; Flatware</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Product 1: Crystal Goblets -->
+            <article data-category="crystal" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-travertine-card border border-travertine-border rounded-sm overflow-hidden flex flex-col justify-between group">
+              <div>
+                <div class="relative aspect-[4/3] bg-travertine-surface overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxdWs2YOJm9pEFu4K6-zejsRB3rkOLp_6HVfJ06tQvon88DySMNEsVOKRmSS48QCZA0MzQjVPI4wki1sne_b4YltrDQauhK5ErPiH2Ec8AWcFk2liWsjDggTXmF_OWdC_P4QiV9dMFKl5zRfNfI56ij44x3OKUmEVgeCbtr4G50BoJ7erPS4cRJIIFHVVJ3UJREt7boeNVmbC1LcpY-6Gwpw7DzYtIya6r3Y6moR03zmX4Nu91uxFHcIRezhTvk2Jq" alt="Harcourt ruby and clear faceted lead crystal wine goblets" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-gutter-md left-gutter-md inline-flex items-center px-gutter-sm py-gutter-xs bg-garnet text-on-garnet rounded-sm uppercase tracking-widest">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Baccarat Icon</span>
+                  </span>
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <header class="flex items-baseline justify-between gap-gutter-sm">
+                    <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-travertine-ink">Harcourt Ruby Goblets</h3>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-brass tabular-nums">$720.00</span>
+                  </header>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-muted">Pair of 6-Facet Clear &amp; Ruby Crystal</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-travertine-border flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-travertine-muted uppercase">Tableware · In Stock</span>
+                <button type="button" class="add-to-bag-btn inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase tracking-widest text-garnet hover:text-garnet-deep transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Add to Bag</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 2: Crystal Decanter -->
+            <article data-category="crystal" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-travertine-card border border-travertine-border rounded-sm overflow-hidden flex flex-col justify-between group">
+              <div>
+                <div class="relative aspect-[4/3] bg-travertine-surface overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJeCg619MkL_2RPbfVqxwAHuRaJH1ncp_w7lMrVL79vb3JdM4LICQpE9JWeMm6R26b0cHts_CraJyIvEVHNiWdPspzTur9T2GeHuLhukhPvbnyEu9oxSPblHgdHrt-eQoVUSr-PzH1kBLPZPHO-hDFnDDgLevCjSNR6TFOFSMuaaywlBvCq4W4hA_CC7gBrxwzo6hKQDsod8JK9VJmxrd0HQcEPjFiYM5_LNCEL58hNm5J6H9_hYK4LkWf_pRWgVVqQA" alt="Vendôme faceted lead crystal wine decanter and tumbler" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-gutter-md left-gutter-md inline-flex items-center px-gutter-sm py-gutter-xs bg-travertine-card text-travertine-ink border border-travertine-border rounded-sm uppercase tracking-widest">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Hand-Cut</span>
+                  </span>
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <header class="flex items-baseline justify-between gap-gutter-sm">
+                    <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-travertine-ink">Vendôme Decanter</h3>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-brass tabular-nums">$1,150.00</span>
+                  </header>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-muted">Sculpted Crystal Carafe &amp; Tumbler</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-travertine-border flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-travertine-muted uppercase">Tableware · In Stock</span>
+                <button type="button" class="add-to-bag-btn inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase tracking-widest text-garnet hover:text-garnet-deep transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Add to Bag</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 3: Porcelain Dinnerware -->
+            <article data-category="porcelain" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-travertine-card border border-travertine-border rounded-sm overflow-hidden flex flex-col justify-between group">
+              <div>
+                <div class="relative aspect-[4/3] bg-travertine-surface overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCtI-0sMFXG197F85VG6cohlgrg4xq0UbelgmA3t8OjwALnIVMg5w_sthEYP8rDBclXea2QlhzZVdUQOp7P5h5M3Mef-YiMIMP7d3015kDkXIMYglGp6FiNn1V1MtxgLUBRAXfqDMhbfyBBwJ8QAjct2scCvnkU7IO1fcI1yH8uW2RoN5g8B8lR6YdqU8Z5aVyFUKsTFNhomcREinSZY9XIHyZkGF5uYlekrGFVZ3xqSwQ_7lmt6bY8vszFFM68v0klgRPPofc" alt="Impératrice Limoges porcelain dinner plates rimmed with 24k gold filigree" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105">
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <header class="flex items-baseline justify-between gap-gutter-sm">
+                    <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-travertine-ink">Impératrice Plates</h3>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-brass tabular-nums">$890.00</span>
+                  </header>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-muted">6-Piece Gold-Rimmed Limoges</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-travertine-border flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-travertine-muted uppercase">Tableware · In Stock</span>
+                <button type="button" class="add-to-bag-btn inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase tracking-widest text-garnet hover:text-garnet-deep transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Add to Bag</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 4: Versailles Silver Flatware -->
+            <article data-category="cutlery" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-travertine-card border border-travertine-border rounded-sm overflow-hidden flex flex-col justify-between group">
+              <div>
+                <div class="relative aspect-[4/3] bg-travertine-surface overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBrW6oze_hIrTN-6fg_KWUDsa11TZDgYSoBwce8Gg4ktbXCpCxAoLVRJuj4gHJVdtQgKM__EbWaXe4y01wDRsCDaY1tYMapVCK4VQv7tavSwhjpv8Ig23IJHan4ufIySJtPUxSlXG1qaMpE4k1aQVVBW2sJK36GywxjMr8rpmQn3WlG_g8yoVfO_qveuHnHsOya6jD_rUwm21RjWVSUyvtQTPjUJphMkTbrIY1YyaWFcl4Wion7MqPgNyBSqhaM7oY" alt="Versailles 24-piece silver-plated flatware set" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-gutter-md left-gutter-md inline-flex items-center px-gutter-sm py-gutter-xs bg-travertine-card text-travertine-ink border border-travertine-border rounded-sm uppercase tracking-widest">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Heritage</span>
+                  </span>
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <header class="flex items-baseline justify-between gap-gutter-sm">
+                    <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-travertine-ink">Versailles Set</h3>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-brass tabular-nums">$1,280.00</span>
+                  </header>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-muted">24-Piece 80μm Silver Flatware</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-travertine-border flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-travertine-muted uppercase">Cutlery · In Stock</span>
+                <button type="button" class="add-to-bag-btn inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase tracking-widest text-garnet hover:text-garnet-deep transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Add to Bag</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 5: Solstice Vermeil Flatware -->
+            <article data-category="cutlery" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-travertine-card border border-travertine-border rounded-sm overflow-hidden flex flex-col justify-between group">
+              <div>
+                <div class="relative aspect-[4/3] bg-travertine-surface overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQo73M_zfLIUYOTvcxPm91vjvtxylK4sb6cMQPsZQojc7S2RRbgyMDyeZw3fCaD5qijhZjSrRO552dDfHIdpDZmH6yP0XmO2--_sARq3_k2dkCwb7VAUifYLidMoZrrKbMr5-IFUmyC_R12TuIZp4SvscNYyUJkrv56i092K7_-vJdjQt5Vci3ZZHWxPLx6LdtCeNa3UW_Sm0pOjVNAdle1HcvyRVuep-CzKi3iT2iGQECQrHtjHL4zJJxgCvZ8w" alt="Solstice 24k gold vermeil flatware place setting" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-gutter-md left-gutter-md inline-flex items-center px-gutter-sm py-gutter-xs bg-travertine-card text-travertine-ink border border-travertine-border rounded-sm uppercase tracking-widest">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">24k Vermeil</span>
+                  </span>
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <header class="flex items-baseline justify-between gap-gutter-sm">
+                    <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-travertine-ink">Solstice Vermeil</h3>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-brass tabular-nums">$1,480.00</span>
+                  </header>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-muted">24-Piece Brushed Gold Setting</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-travertine-border flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-travertine-muted uppercase">Cutlery · In Stock</span>
+                <button type="button" class="add-to-bag-btn inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase tracking-widest text-garnet hover:text-garnet-deep transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Add to Bag</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Product 6: Lumière Crystal Carving -->
+            <article data-category="cutlery" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="product-card h-full bg-travertine-card border border-travertine-border rounded-sm overflow-hidden flex flex-col justify-between group">
+              <div>
+                <div class="relative aspect-[4/3] bg-travertine-surface overflow-hidden">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAlPq-ftkWBGrL0J3Syx6zHokbSIC71KHTmr4k0kq5wvgVhTHmcd_vKwcEzIM3w2YYSoaNsmRg09Qq_jwlKqHClDmhaDzVE1PBIIxSlO21DNHHPyoqRamw6tXzYF5k2_nUgSMrmWpjwwRwbIQw2evXvMtD0SSTgyfAZ8lzmh-oy5rFaL-7LCWyodbGac7C4QbkmOJjpDiiPqiFViR_UzcRYVhEIa6ShdWbYs8bt8XoILzjodoFn1n1ESlG-IrY" alt="Lumière crystal-handled carving knife and fork set" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="absolute top-gutter-md left-gutter-md inline-flex items-center px-gutter-sm py-gutter-xs bg-garnet text-on-garnet rounded-sm uppercase tracking-widest">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm">Limited Edition</span>
+                  </span>
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <header class="flex items-baseline justify-between gap-gutter-sm">
+                    <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-travertine-ink">Lumière Carving</h3>
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-brass tabular-nums">$640.00</span>
+                  </header>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-muted">2-Piece Cut Crystal &amp; Steel</p>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-travertine-border flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-travertine-muted uppercase">Cutlery · 14 Left</span>
+                <button type="button" class="add-to-bag-btn inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase tracking-widest text-garnet hover:text-garnet-deep transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Add to Bag</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Design & Architecture Section -->
+      <section id="design" class="py-section-md lg:py-section-lg bg-travertine-surface border-b border-travertine-border">
+        <div class="max-w-[1360px] mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-section-md items-center">
+          <div class="lg:col-span-5">
+            <div class="aspect-[3/4] bg-travertine-band border border-travertine-border rounded-sm overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxj0NNyJYti3Fi73J_KAi3LLFg-x8frwUK43a1KsBsNaWvr0qMDE1fLCCi03A-5ROOjsMOzd6N2qg7RpGD_HNMU9AtTiAvD2S4fihiLx28OlikjBLfUvZsQraMNnxhE9-s3Dl4E34og0FOMSkUURQlhNe7I6INO6ggy-eOu3Z-lQ70LYZDwxTpPgiS29luSoiZLjKpGjkONtIn43a7M4IdU7Nyi6ZyG7XvRqxfnIGGOeP2nBIW4Fysqk8evSpeyw" alt="Hand-drawn cutlery silhouette sketches, brass calipers, and finished silver dinner knife" class="w-full h-full object-cover">
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-md">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-garnet uppercase tracking-widest">Design Philosophy · Atelier</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile lg:text-display-md text-travertine-ink text-balance">
+                Where Prismatic Crystal Meets Forged Silver
+              </h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-travertine-muted max-w-prose text-pretty">
+                Inspired by the theatrical clarity of Parisian crystal houses, every Maison Delacroix piece is drafted for light and poise. Faceted crystal stems catch candlelight alongside weighted silver bolsters and gold-filigree Limoges porcelain.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-lg pt-gutter-lg border-t border-travertine-border">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-garnet tabular-nums">24%</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-brass uppercase tracking-widest">Lead Crystal</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-muted text-balance">Mouth-blown and wheel-cut in Lorraine.</p>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-garnet tabular-nums">80μm</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-brass uppercase tracking-widest">Silver Deposit</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-muted text-balance">Reinforced at every tine tip and heel.</p>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-garnet tabular-nums">1842</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-brass uppercase tracking-widest">Paris Hallmark</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-muted text-balance">Stamped on every crystal and silver piece.</p>
+              </div>
+            </div>
+
+            <div>
+              <a href="#slides" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-xl py-gutter-md bg-transparent text-garnet border border-garnet rounded-sm font-label text-label-lg uppercase tracking-widest transition-colors duration-state-change ease-state-change hover:bg-garnet hover:text-on-garnet">
+                <span data-design-text-token="label-lg">View Craftsmanship</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog Posts / Journal Section -->
+      <section id="journal" class="py-section-md lg:py-section-lg bg-travertine-band">
+        <div class="max-w-[1360px] mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="New editorial release" class="inline-block w-2 h-2 rounded-full bg-garnet"></span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-garnet uppercase tracking-widest">The Journal · Dispatches</span>
+              </div>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-travertine-ink">
+                Notes on Crystal, Silver &amp; Hosting
+              </h2>
+            </div>
+            <a href="#journal" class="font-label text-label-lg uppercase tracking-widest text-garnet hover:text-garnet-deep transition-colors duration-state-change inline-flex items-center gap-gutter-xs">
+              <span data-design-text-token="label-lg">Read All Essays</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+            <!-- Blog Post 1 -->
+            <a href="#journal-etiquette" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-travertine-card border border-travertine-border rounded-sm overflow-hidden flex flex-col group transition-colors duration-state-change hover:border-garnet">
+              <div class="aspect-[4/3] bg-travertine-surface overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDCHDFE4N8kAp0R1kpdLv1d-Y4mSGBgTBeq3ULdrlL8oGOXD7owBNICNjy94Ls7opZ3tY_GVpXaViarEyUztjkkT-WzFian5u9sNtuLKsGOZNP5NA1DD1Nj_65orM8o2XvYlleWoCC8KafrVpadqSi717RA_4oX1j3MkOZFwzK8sXMAMMwIl0hT4SCl2ekns90IlXuAPWRKxZvByebrYERENG_SLPfvYBW2Bj1sWDXLmx0JcUC_8QY2ejKh4FE" alt="Formal European table setting with crystal goblets and polished silver flatware" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105">
+              </div>
+              <div class="p-gutter-xl flex flex-col gap-gutter-sm flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-brass uppercase tracking-widest">Table Art · 5 Min Read</span>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-travertine-ink">
+                    The French Table: A Geometry of Crystal &amp; Silver
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-travertine-muted text-pretty">
+                    How classical Parisian place settings pair faceted stemware, Limoges porcelain, and mirror-polished cutlery across courses.
+                  </p>
+                </div>
+                <div class="pt-gutter-md border-t border-travertine-border flex items-center justify-between">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-travertine-muted">Nov 24, 2026</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-garnet uppercase tracking-widest">Read Essay</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- Blog Post 2 -->
+            <a href="#journal-care" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-travertine-card border border-travertine-border rounded-sm overflow-hidden flex flex-col group transition-colors duration-state-change hover:border-garnet">
+              <div class="aspect-[4/3] bg-travertine-surface overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCmdLOhH8XbxhsLxzr3ww0G8NIoZyNd23afJlgXu583pJZyvThUmUmHH1_zuv8XzdwbVre4a38RGAJlmbIX2QXGKKBAhrL4WKVItIPzYtS0yVA3upapE1LzvLMb9bVaxEBxTN9C-692kgnVwknTEpVvk-UJmxbQmk9NetMTMBRjq-oBOgMWkuaTE0ZmmqynMewdYOyqx2KHEoUyevxbtKIYdnTh_8TYrR30VGlH-CyE5KDg8NryUt44cw" alt="Heirloom silver cutlery resting on a soft cream chamois polishing cloth" class="w-full h-full object-cover transition-transform duration-surface-enter ease-surface-enter group-hover:scale-105">
+              </div>
+              <div class="p-gutter-xl flex flex-col gap-gutter-sm flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-sm">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-brass uppercase tracking-widest">Craft &amp; Care · 4 Min Read</span>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-travertine-ink">
+                    Preserving Brilliance: Crystal &amp; Silver Care
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-travertine-muted text-pretty">
+                    Hand-washing rituals for lead crystal, cedar-lined storage for vermeil flatware, and gentle chamois polishing for heirloom sets.
+                  </p>
+                </div>
+                <div class="pt-gutter-md border-t border-travertine-border flex items-center justify-between">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-travertine-muted">Nov 12, 2026</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-garnet uppercase tracking-widest">Read Essay</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-travertine-surface border-t border-travertine-border py-section-md">
+      <div class="max-w-[1360px] mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-travertine-ink uppercase tracking-widest">Maison Delacroix</span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-muted max-w-sm text-pretty">
+            Haute cristallerie, gold-rimmed Limoges porcelain, and silver-plated cutlery crafted in the Parisian heritage tradition.
+          </p>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-garnet uppercase tracking-widest">Boutique</span>
+          <a href="#products" class="font-body text-body-sm text-travertine-muted hover:text-travertine-ink">Crystal &amp; Glassware</a>
+          <a href="#products" class="font-body text-body-sm text-travertine-muted hover:text-travertine-ink">Limoges Porcelain</a>
+          <a href="#products" class="font-body text-body-sm text-travertine-muted hover:text-travertine-ink">Cutlery &amp; Flatware</a>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-garnet uppercase tracking-widest">The Maison</span>
+          <a href="#slides" class="font-body text-body-sm text-travertine-muted hover:text-travertine-ink">Craft Slides</a>
+          <a href="#design" class="font-body text-body-sm text-travertine-muted hover:text-travertine-ink">Design Atelier</a>
+          <a href="#journal" class="font-body text-body-sm text-travertine-muted hover:text-travertine-ink">The Journal</a>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-garnet uppercase tracking-widest">Flagship Salon</span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-travertine-muted">11 Place des États-Unis, 75116 Paris</p>
+          <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-travertine-muted">concierge@maisondelacroix.fr</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-script="404fe393959c8ebb===../../images/slide_forging_craft.jpg|||73128f7f401e54a9===../../images/baccarat_hero_crystal.jpg">
+    (function () {
+      // Intro Photo / Atelier Film toggle
+      var toggleBtn = document.getElementById('toggle-intro-film');
+      var heroImg = document.getElementById('hero-media-img');
+      var filmIcon = document.getElementById('film-icon');
+      var filmLabel = document.getElementById('film-label');
+      var modePill = document.getElementById('media-mode-pill');
+      var mediaCaption = document.getElementById('media-caption');
+      var isFilmMode = false;
+
+      if (toggleBtn) {
+        toggleBtn.addEventListener('click', function () {
+          isFilmMode = !isFilmMode;
+          if (isFilmMode) {
+            heroImg.src = 'https://lh3.googleusercontent.com/aida/ALJJyrAUhqMMSqgaOwCZOcTiRSdvFpuFSEH6zObSExzAlj3Lza_1JxvIMs9MmBr8_4MO53v4l-PrdcZFWa0fQd8b_MbyLYJp4K9l2GNeuEM_6CRhL_CrjGSR4McpRZ2BFty27Aursk-SLWu_qQr5xEaeyeu0K1wSNwquTWtt2NlNps9sll_F6O6R5lynGGiYwKvIO5XXu0bjoBXL96l7hAWxROD_UNzdTXq-iDikj9Hxs3L15nAs8tR9UvqL803kYNo';
+            filmIcon.textContent = 'pause_circle';
+            filmLabel.textContent = 'Return to Campaign Photo';
+            modePill.textContent = 'FILM · 00:42';
+            mediaCaption.textContent = 'Atelier Reel: Master glasscutters and silversmiths shaping crystal and silver in our French workshops.';
+          } else {
+            heroImg.src = 'https://lh3.googleusercontent.com/aida/ALJJyrARyPVHdhezX9uyzPP6-UJaby84cVjJNEUYVHs9BC0oDAfU8i5l5UeYh91MGdMA6U9jF0-L8QPfUzMDX4nxhW0ALv9ssJi5ES991JkAna5PPIpzuWmNl-c50ppyy__QAtWvpDwfj-axCSyDgk6rlBHfq8VBw47mpmmsA29Ebk9BWN03tfREUSARnWk7A_mw0GoyLgyiB6rBKJe7PnIW32xusn2BfibvzrGFs9yjmXLaP-c85zAHi8CCnrS-axlVKw';
+            filmIcon.textContent = 'play_circle';
+            filmLabel.textContent = 'Watch Atelier Film';
+            modePill.textContent = 'STILL · 01';
+            mediaCaption.textContent = 'Place Vendôme evening setting. Toggle to preview the 35mm crystal & silver atelier reel.';
+          }
+        });
+      }
+
+      // Info Slides Carousel
+      var slides = document.querySelectorAll('#craft-carousel [data-slide-index]');
+      var dots = document.querySelectorAll('#craft-carousel [data-slide-dot]');
+      var prevBtn = document.getElementById('prev-slide-btn');
+      var nextBtn = document.getElementById('next-slide-btn');
+      var currentSlide = 0;
+
+      function showSlide(index) {
+        currentSlide = (index + slides.length) % slides.length;
+        slides.forEach(function (slide, idx) {
+          if (idx === currentSlide) {
+            slide.removeAttribute('hidden');
+          } else {
+            slide.setAttribute('hidden', '');
+          }
+        });
+        dots.forEach(function (dot, idx) {
+          if (idx === currentSlide) {
+            dot.setAttribute('aria-current', 'true');
+            dot.classList.remove('bg-travertine-border');
+            dot.classList.add('bg-garnet');
+          } else {
+            dot.setAttribute('aria-current', 'false');
+            dot.classList.remove('bg-garnet');
+            dot.classList.add('bg-travertine-border');
+          }
+        });
+      }
+
+      if (prevBtn) prevBtn.addEventListener('click', function () { showSlide(currentSlide - 1); });
+      if (nextBtn) nextBtn.addEventListener('click', function () { showSlide(currentSlide + 1); });
+      dots.forEach(function (dot) {
+        dot.addEventListener('click', function () {
+          showSlide(parseInt(dot.getAttribute('data-slide-dot'), 10));
+        });
+      });
+
+      // Product Category Filter
+      var filterTabs = document.querySelectorAll('.filter-tab');
+      var productCards = document.querySelectorAll('.product-card');
+
+      filterTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var filter = tab.getAttribute('data-filter');
+          filterTabs.forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.classList.remove('bg-garnet', 'text-on-garnet');
+            t.classList.add('bg-travertine-card', 'text-travertine-ink', 'border', 'border-travertine-border');
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.classList.remove('bg-travertine-card', 'text-travertine-ink', 'border', 'border-travertine-border');
+          tab.classList.add('bg-garnet', 'text-on-garnet');
+
+          productCards.forEach(function (card) {
+            if (filter === 'all' || card.getAttribute('data-category') === filter) {
+              card.removeAttribute('hidden');
+            } else {
+              card.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+
+      // Add to Bag interaction
+      var bagCountText = document.getElementById('bag-count-text');
+      var bagCount = 2;
+      document.querySelectorAll('.add-to-bag-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          bagCount += 1;
+          if (bagCountText) bagCountText.textContent = String(bagCount);
+          var labelSpan = btn.querySelector('[data-design-text-token="label-lg"]');
+          if (labelSpan) {
+            labelSpan.textContent = 'Added';
+            setTimeout(function () {
+              labelSpan.textContent = 'Add to Bag';
+            }, 1200);
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
